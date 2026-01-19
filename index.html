@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jordan Lestaluhu Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="path/to/font-awesome/css/font-awesome.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top luxury-nav">
+        <div class="container">
+            <a class="navbar-brand luxury-brand" href="#home">
+                <span class="brand-icon"><i class="fas fa-crown"></i></span>
+                <span class="brand-text">Portfolio</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#education">Education</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experience">Experience</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skill</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6 hero-content">
+                    <h1 class="hero-title">
+                        <span class="title-line">Jordan Lestaluhu</span>
+                        <span class="title-subtitle">Bachelor of Computer Science (B.C.S)</span>
+                    </h1>
+                    <p class="hero-description">
+                        Passionate professional dedicated to excellence and innovation. 
+                        Bringing creative solutions and strategic thinking to every project.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-luxury">Get In Touch</a>
+                        <a href="#experience" class="btn btn-luxury-outline">View Work</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <div class="profile-image-container">
+                        <div class="profile-image">
+                            <img src="img/jordan.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#education"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <section id="education" class="section-luxury">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Education</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Academic Journey & Qualifications</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2017 - 2021</div>
+                        <h3 class="timeline-title">Bachelor's Degree in Computer Science</h3>
+                        <h4 class="timeline-institution">Universitas Sepuluh Nopember Papua</h4>
+                        <p class="timeline-description">
+                            Specialized in software engineering and multimedia. 
+                            Graduated with GPA: 3.5/4.0.
+                        </p>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section-luxury section-dark">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Experiences</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Formal Career</p>
+            </div>
+
+            <div class="experience-grid">
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div class="experience-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div>
+                            <h3 class="experience-title">Advanced Teacher</h3>
+                            <h4 class="experience-company">Koding Next Manado</h4>
+                            <div class="experience-date">2025 - Present</div>
+                        </div>
+                    </div>
+                    <p class="experience-description">
+                        teaches children aged 8 to 16 years about Python, Javascript, LUA (Roblox), Robotics and others.
+                    </p>
+
+                    <div class="experience-tech">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">LUA</span>
+                        <span class="tech-badge">MySQL</span>
+                        <span class="tech-badge">C++</span>
+                        <span class="tech-badge">Scratch</span>
+                    </div>
+                    <br><br>
+                    <!-- Carousel -->
+                    <div id="demo1" class="carousel slide" data-bs-ride="carousel">
+
+                    <!-- Indicators/dots -->
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#demo1" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#demo1" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#demo1" data-bs-slide-to="2"></button>
+                    </div>
+                    <br><br>
+                    <!-- The slideshow/carousel -->
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                        <img src="img/doc8.jpg" alt="Los Angeles" class="d-block" style="width:100%">
+                        </div>
+                        <div class="carousel-item">
+                        <img src="img/doc9.jpg" alt="Chicago" class="d-block" style="width:100%">
+                        </div>
+                        <div class="carousel-item">
+                        <img src="img/doc10.jpg" alt="New York" class="d-block" style="width:100%">
+                        </div>
+                    </div>
+                    
+                    <!-- Left and right controls/icons -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#demo1" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#demo1" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                    </div>
+                    <!--- end of Slideshow/Carousel-->
+                </div>
+
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div class="experience-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div>
+                            <h3 class="experience-title">Advanced Teacher</h3>
+                            <h4 class="experience-company">Koding Next Jayapura</h4>
+                            <div class="experience-date">2023 - 2025</div>
+                        </div>
+                    </div>
+                    <p class="experience-description">
+                        teaches children aged 8 to 16 years about Python, Javascript, LUA (Roblox), Robotics and others.
+                    </p>
+
+                    <div class="experience-tech">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">LUA</span>
+                        <span class="tech-badge">MySQL</span>
+                        <span class="tech-badge">C++</span>
+                        <span class="tech-badge">Scratch</span>
+                    </div>
+                    <!-- Carousel -->
+                    <div id="demo2" class="carousel slide" data-bs-ride="carousel">
+
+                    <!-- Indicators/dots -->
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#demo2" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#demo2" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#demo2" data-bs-slide-to="2"></button>
+                    </div>
+                    <br><br>
+                    <!-- The slideshow/carousel -->
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                        <img src="img/doc5.jpg" alt="Los Angeles" class="d-block" style="width:100%">
+                        </div>
+                        <div class="carousel-item">
+                        <img src="img/doc6.jpg" alt="Chicago" class="d-block" style="width:100%">
+                        </div>
+                        <div class="carousel-item">
+                        <img src="img/doc7.jpg" alt="New York" class="d-block" style="width:100%">
+                        </div>
+                    </div>
+                    
+                    <!-- Left and right controls/icons -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#demo2" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#demo2" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                    </div>
+                    <!--- end of Slideshow/Carousel-->
+                </div>
+
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div class="experience-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div>
+                            <h3 class="experience-title">Study Program Secretary</h3>
+                            <h4 class="experience-company">Universitas Sepuluh Nopember Papua</h4>
+                            <div class="experience-date">2022 - 2023</div>
+                        </div>
+                    </div>
+                    <p class="experience-description">
+                        prepare lecture schedules, organize important documents belonging to the study program,
+                        become a broadcast operator for certain events related to study program activities.
+                    </p>
+
+                    <div class="experience-tech">
+                        <span class="tech-badge">Microsoft Office</span>
+                        <span class="tech-badge">Google Worksheet</span>
+                        <span class="tech-badge">OBS Studio</span>
+                    </div>
+                    <br><br>
+                    <!-- Carousel -->
+                    <div id="demo3" class="carousel slide" data-bs-ride="carousel">
+
+                    <!-- Indicators/dots -->
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#demo3" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#demo3" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#demo3" data-bs-slide-to="2"></button>
+                    </div>
+                    
+                    <!-- The slideshow/carousel -->
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                        <img src="img/doc.jpg" alt="Los Angeles" class="d-block" style="width:100%">
+                        </div>
+                        <div class="carousel-item">
+                        <img src="img/doc2.jpg" alt="Chicago" class="d-block" style="width:100%">
+                        </div>
+                        <div class="carousel-item">
+                        <img src="img/doc4.jpg" alt="New York" class="d-block" style="width:100%">
+                        </div>
+                    </div>
+                    
+                    <!-- Left and right controls/icons -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#demo3" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#demo3" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                    </div>
+                    <!--- end of Slideshow/Carousel-->
+                </div>
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div class="experience-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div>
+                            <h3 class="experience-title">Laboratory Staff</h3>
+                            <h4 class="experience-company">Universitas Sepuluh Nopember Papua</h4>
+                            <div class="experience-date">2019 - 2022</div>
+                        </div>
+                    </div>
+                    <p class="experience-description">
+                        prepare a practical schedule for students and lecturers.
+                        managing Campus's Database and Website.
+                        manage and control Campus's facilities and infrastructure data.
+                        provide and control zoom rooms for online-based classes.
+                    </p>
+
+                    <div class="experience-tech">
+                        <span class="tech-badge">Microsoft Office</span>
+                        <span class="tech-badge">Google Worksheet</span>
+                        <span class="tech-badge">MySQL</span>
+                        <span class="tech-badge">Zoom</span>
+                    </div>
+                </div>
+                <div class="experience-card">
+                    <div class="experience-header">
+                        <div class="experience-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div>
+                            <h3 class="experience-title">School IT Administration
+                                /Operator</h3>
+                            <h4 class="experience-company">SMK Negeri 1 Jayapura</h4>
+                            <div class="experience-date">2017 - 2019</div>
+                        </div>
+                    </div>
+                    <p class="experience-description">
+                        manage, organize, and document data on students, teachers,
+                        other educational staff, and school facilities and infrastructure.
+                    </p>
+
+                    <div class="experience-tech">
+                        <span class="tech-badge">Microsoft Office</span>
+                        <span class="tech-badge">Google Worksheet</span>
+                    </div>
+                </div>
+            </div>
+            <div class="section-header text-center">
+                <h2 class="section-title"></h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Informal Career</p>
+            </div>
+            <div class="experience-card">
+                    <div class="experience-header">
+                        <div class="experience-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div>
+                            <h3 class="experience-title">Music Producer</h3>
+                            <div class="experience-date">2015 - Present</div>
+                        </div>
+                    </div>
+                    <p class="experience-description">
+                        Currently producing music as "Yora Yori" since 2021. Started since 2015 only using a laptop and headset.
+                        The main genre is electronic dance music such as dubstep, house, and others.
+                        experienced using FL Studio and Ableton Live. Also currently a DJ for small-scale parties.
+                    </p>
+                    <!-- Picture Set 1 -->
+                        <div class="d-flex flex-column flex-sm-row flex-wrap gap-3 justify-content-left">
+                            <div class="position-relative overflow-hidden" style="width:200px; height:200px;">
+                                <img src="img/doc11.jpg" class="position-absolute top-50 start-50 translate-middle w-100 h-100 object-fit-cover" alt="Cropped Image">
+                            </div>
+                            <div class="position-relative overflow-hidden" style="width:200px; height:200px;">
+                                <img src="img/doc12.jpg" class="position-absolute top-50 start-50 translate-middle w-100 h-100 object-fit-cover" alt="Cropped Image">
+                            </div>
+                            <div class="position-relative overflow-hidden" style="width:200px; height:200px;">
+                                <img src="img/yorayori.jpg" class="position-absolute top-50 start-50 translate-middle w-100 h-100 object-fit-cover" alt="Cropped Image">
+                            </div>
+                        </div>
+                        <br>
+                    <!-- end of picture set -->
+                    <div class="experience-tech">
+                        <a style="text-decoration: none;color: white;" href="https://www.youtube.com/@yorayori" target="_blank"><span class="tech-badge"><i class="bi bi-youtube"></i></span></a>
+                        <a style="text-decoration: none;color: white;" href="https://www.instagram.com/yorayorisound/" target="_blank"><span class="tech-badge"><i class="bi bi-instagram"></i></span></a>
+                        <a style="text-decoration: none;color: white;" href="https://www.tiktok.com/@yorayorisound" target="_blank"><span class="tech-badge"><i class="bi bi-tiktok"></i></span></a>
+                        <a style="text-decoration: none;color: white;" href="https://open.spotify.com/intl-id/artist/0GpebsjGXjsGWMfufSXnTM?si=32sxPcs3RHKXHcW6HHmW3g" target="_blank"><span class="tech-badge"><i class="bi bi-spotify"></i></span></a>
+                        <a style="text-decoration: none;color: white;" href="https://soundcloud.com/yora-yori" target="_blank"><span class="tech-badge"><i class="fa-brands fa-soundcloud"></i></span></a>
+                    </div>
+                </div>
+ 
+        </div>
+    </section>
+
+    <section id="skills" class="section-luxury">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Skills</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Technical Expertise & Competencies</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">
+                            <i class="fas fa-code"></i> Software/Tool Skills
+                        </h3>
+                        
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">FL Studio</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">OBS Studio</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">DaVinci Resolve</span>
+                                <span class="skill-percentage">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 88%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Web Development</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Arduino</span>
+                                <span class="skill-percentage">55%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 55%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">
+                            <i class="fas fa-users"></i> Professional Skills
+                        </h3>
+                        
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Music Production</span>
+                                <span class="skill-percentage">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 92%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Broadcasting Operation</span>
+                                <span class="skill-percentage">94%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 94%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Video Editing</span>
+                                <span class="skill-percentage">87%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 87%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Micro Controller Installation</span>
+                                <span class="skill-percentage">50%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 50%"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-item">
+                            <div class="skill-header">
+                                <span class="skill-name">Programming</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tools-section mt-5">
+                <h3 class="text-center mb-4">Tools & Technologies</h3>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <img src="img/fl.png" alt="" width="60" height="80"><br>
+                        <span>FL Studio</span>
+                    </div>
+                    <div class="tool-card">
+                        <img src="img/obs.png" alt="" width="80" height="80"><br>
+                        <span>OBS Studio</span>
+                    </div>
+                    <div class="tool-card">
+                        <img src="img/davinci.png" alt="" width="80" height="80"><br>
+                        <span>DaVinci Resolve</span>
+                    </div>
+                    <div class="tool-card">
+                        <img src="img/xampp.png" alt="" width="80" height="80"><br>
+                        <span>XAMPP</span>
+                    </div>
+                    <div class="tool-card">
+                        <img src="img/vscode.png" alt="" width="80" height="80"><br>
+                        <span>Visual Studio Code</span>
+                    </div>
+                    <div class="tool-card">
+                        <img src="img/git.png" alt="" width="80" height="80"><br>
+                        <span>Git</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-luxury section-dark">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Contact</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Let's Connect & Collaborate</p>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="contact-info">  
+                        
+                        <div class="contact-item"> 
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:fauzan.m.jordan.l@gmail.com">fauzan.m.jordan.l@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>North Sulawesi, Indonesia</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="luxury-footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Jordan Lestaluhu. All rights reserved.</p>
+                <p class="footer-tagline">Crafted with <i class="fas fa-heart"></i> and passion</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+O+d+K+D+X+Y+Z+A+B+C+D+E+F+G+H+I+J+K+L+M+N+O+P+Q+R+S+T+U+V+W+X+Y+Z+a+b+c+d+e+f+g+h+i+j+k+l+m+n+o+p+q+r+s+t+u+v+w+x+y+z+0+1+2+3+4+5+6+7+8+9+!" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>
